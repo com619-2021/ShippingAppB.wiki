@@ -4,8 +4,8 @@ This is a micro-service dedicated to managing ship bookings coming into Southamp
 
 ## Data flow diagram
 
-(DFD)[documentaion/DFD.md]
+[DFD](documentaion/DFD.md)
 
 ## Entity relationship diagram
 
-(ERD)[documentaion/ERD.md]
+[ERD](documentaion/ERD.md)
