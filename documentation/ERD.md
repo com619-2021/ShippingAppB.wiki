@@ -1,1 +1,1 @@
-[[files/images/ERD_Shipping_Line.jpeg]]
+![ERD image](files/images/ERD_Shipping_Line.jpeg)
