@@ -2,6 +2,9 @@
 
 This is a micro-service dedicated to managing ship bookings coming into Southampton Port. For documentation see below:
 
+## Requirements
+[Requirements](requirements)
+
 ## Data flow diagram
 
 [DFD](DFD)
@@ -9,3 +12,6 @@ This is a micro-service dedicated to managing ship bookings coming into Southamp
 ## Entity relationship diagram
 
 [ERD](ERD)
+
+## Use case diagram
+[Use case diagram](UseCaseDiagram)
