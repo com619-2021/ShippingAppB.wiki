@@ -6,7 +6,7 @@ There are 2 main types of requirement for this project, these are: required (R) 
 
 |Requirement ID | Requirement Description | Type |
 |---------------|-------------------------|------|
-|001 |There must be a REST API that accepts requests to book a shipping line slot. |R |
+|001 |There must be a REST API that accepts requests to book a shipping line slot. This will require information on: ships inventory (both cargo and passenger) |R |
 |002 |The application must use a REST API that calls out to the port micro-service for a port booking. |R |
 |003 |The application will need customer confirmation of their booking. |N |
 |004 |The REST API must accept a request to cancel a booking. |R |
