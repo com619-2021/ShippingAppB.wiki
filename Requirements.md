@@ -1,18 +1,23 @@
 ## purpose of application
 
-## The requirements
+## The requirements 
 
-There are 2 main types of requirement for this project, these are: required (R) and Nice to haves (N). 
+|Requirement ID | Requirement Description | Priority | Type |
+|---------------|-------------------------|------|----------|
+|001 |There must be 2 rest apis that are accessed for bookings and catalouge.|Highest|Functional|
+|002|Each API must have user acounts|Highets|system|
+|003|Each API must have user access levels|Highest|system|
+|004|The booking API will accept a booking with these parameters: cargo type (passenger / non-passenger), cargo wieght in Killograms, size the cargo will take up in V/m^2|Highest|functional|
+|005|From the parameters the size of ship will be deduced|Highest|Functional|
+|006|Once the size of the ship needed is deduced, a call to the port service will need to be made to get booking times|Highest|functional|
+|007|A request will be sent to the harbour masters asking for available pilots for the given size of ship|Highest|functional|
+|008|The availabilty of both port and pilot will be cross-referenced to ensure there is a pilot available to dock in the correct port|Highest|functional|
+|009|The rest API for bookings will allow the customer to choose a time and date from available options|Highest|functional|
+|010|Once a customer has selected a booking, a reciept will be got from the other services API to ensure that their services are booked|Highest|functional|
+|011|The rest api for bookings will return a sum of the prices for services and the breakdown of the total|Highest|functional|
+|012|The customer will be able to cancel their bookings|Highest|system|
+|013|The customer will be able to inform the bookings api of a late arrival|highest|system|
+|014|The bookings api will deseminate the late booking information to the other services|Highest|functional|
 
-|Requirement ID | Requirement Description | Type |
-|---------------|-------------------------|------|
-|001 |There must be a REST API that accepts requests to book a shipping line slot. This will require information on: ships inventory (both cargo and passenger) and weight of that inventory. |R |
-|002 |The application must use a REST API that calls out to the port micro-service for a port booking. |R |
-|003 |The application will need customer confirmation of their booking. |N |
-|004 |The REST API must accept a request to cancel a booking. |R |
-|005 |The REST API must accept a request to update inform other services of a late arrival. |R |
-|006 |The REST API must return a price for the booking. |R (not sure if this is our responsibility)|
-|007 |A Database is needed to store the booking references received from other services. |R |
-|008 |The database should be accessible via the REST API to provide booking information to other services. |R |
-|009 |
+
          
