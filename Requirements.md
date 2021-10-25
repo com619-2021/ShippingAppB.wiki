@@ -14,7 +14,7 @@
 |008|The availability of both port and pilot will be cross-referenced to ensure there is a pilot available to dock in the correct port |Highest| functional|
 |009|The rest API for bookings will allow the customer to choose a time and date from available options |Highest |functional|
 |010|Once a customer has selected a booking, a receipt will be got from the other services API to ensure that their services are booked |Highest |functional|
-|011|The rest api for bookings will return a sum of the prices for services and the breakdown of the total|Highest|functional|
+|011|The rest api for bookings will return a sum of the prices for services and the breakdown of the total |Highest |functional|
 |012|The customer will be able to cancel their bookings |Highest |system|
 |013|The customer will be able to inform the bookings api of a late arrival |highest |system|
 |014|The bookings api will disseminate the late booking information to the other services |Highest |functional|
