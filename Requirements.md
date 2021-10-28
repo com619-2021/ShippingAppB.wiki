@@ -1,3 +1,7 @@
+## Abstract
+
+These requirements are to be used to create epics and issues for the DEV team to work on. The application will first be developed as a proof of concept, then move into an MVP if decision point 1 is sucessful.
+
 ## purpose of application
 
 ## The requirements 
