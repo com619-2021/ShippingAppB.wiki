@@ -18,7 +18,7 @@
 |012|The customer will be able to cancel their bookings |Highest |system|
 |013|The customer will be able to inform the bookings api of a late arrival |highest |system|
 |014|The bookings api will disseminate the late booking information to the other services |Highest |functional|
-|015|The ship will need to have these properties: mass UK tonneage, depth ship can go, cargo carry type, ID |Highest |system|
+|015|The ship will need to have these properties: mass (UK tonneage), depth ship can go(meters), cargo carry type, ID |Highest |system|
 
 
          
