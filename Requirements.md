@@ -7,7 +7,7 @@
 |001 |There must be 2 rest apis that are accessed for bookings and catalogue.| Highest |Functional|
 |002|Each API must have user acounts| Highest |system|
 |003|Each API must have user access levels |Highest |system|
-|004|The booking API will accept a booking with these parameters: cargo type (passenger / non-passenger), cargo weight in Kilograms, volume of the cargo will take up in m^3|Highest|functional|
+|004|The booking API will accept a booking with these parameters: cargo type (passenger / non-passenger), cargo weight in UK Tonnes, volume of the cargo will take up in m^3|Highest|functional|
 |005|From the parameters the size of ship will be deduced |Highest |Functional|
 |006|Once the size of the ship needed is deduced, a call to the port service will need to be made to get booking times |Highest |functional|
 |007|A request will be sent to the harbour masters asking for available pilots for the given size of ship |Highest| functional|
