@@ -5,7 +5,7 @@
 |Requirement ID | Requirement Description | Priority | Type |
 |---------------|-------------------------|------|----------|
 |001 |There must be 2 rest apis that are accessed for bookings and catalogue.| Highest |Functional|
-|002|Each API must have user acounts| Highest |system|
+|002|Each API must have user acounts| High |system|
 |003|Each API must have user access levels |Highest |system|
 |004|The booking API will accept a booking with these parameters: cargo type (passenger / non-passenger), cargo weight in UK Tonnes, volume of the cargo will take up in m^3|Highest|functional|
 |005|From the parameters the size of ship will be deduced |Highest |Functional|
@@ -18,6 +18,7 @@
 |012|The customer will be able to cancel their bookings |Highest |system|
 |013|The customer will be able to inform the bookings api of a late arrival |highest |system|
 |014|The bookings api will disseminate the late booking information to the other services |Highest |functional|
+|015|The ship will need to have these properties: mass UK tonneage, depth ship can go, cargo carry type, ID |Highest |system|
 
 
          
