@@ -24,6 +24,7 @@ These requirements are to be used to create epics and issues for the DEV team to
 |014|The bookings api will disseminate the late booking information to the other services |Highest |functional|
 |015|The ship will need to have these properties: weight of ship(UK tonneage), depth ship can go(meters), cargo carry type, ID, Carry weight (tonnes) |Highest |system|
 |016|Booking properites: ID, customer company ID, Arrival time, Depature time (from docked port), port ID, pilot ID| highest | functional|
+|017|Port service require a date, ship draft, ship width and ship length for a booking| highest | system|
 
 
          
