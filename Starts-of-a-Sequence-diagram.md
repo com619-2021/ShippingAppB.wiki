@@ -4,4 +4,4 @@
 
 ## Booking
 
-![image2](files/images/SequenceDiagramOrderingShipment.png
+![image2](files/images/SequenceDiagramOrderingShipment.png)
