@@ -1,1 +1,1 @@
-![image](files/images/User_Stories.png)
+![image](files/images/SequenceDiagramCancellingBooking.png.png)
