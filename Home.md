@@ -5,17 +5,10 @@ This is a micro-service dedicated to managing ship bookings coming into Southamp
 ## Requirements
 [Requirements](requirements)
 
-## Data flow diagram
+## Diagrams
 
-[DFD](DFD)
-
-## Entity relationship diagram
-
-[ERD](ERD)
-
-## UML diagram
-
-[UML](UML)
-
-## Use case diagram
-[Use case diagram](UseCaseDiagram)
+- [DFD](DFD)
+- [ERD](ERD)
+- [UML](UML)
+- [Use case diagram](UseCaseDiagram)
+- [Sequence](SequenceDiagram)
