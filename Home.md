@@ -11,4 +11,4 @@ This is a micro-service dedicated to managing ship bookings coming into Southamp
 - [ERD](ERD)
 - [UML](UML)
 - [Use case diagram](UseCaseDiagram)
-- [Sequence](SequenceDiagram)
+- [Sequence](Sequence diagram)
