@@ -1,21 +1,14 @@
 ## Welcome to the ShippingAppB wiki!
 
-This is a micro-service dedicated to managing ship bookings coming into Southampton Port. For documentation see below:
+This is a micro-service dedicated to managing ship bookings coming into Southampton Port.
 
-## Requirements
-[Requirements](requirements)
+## Documentation
+- [Requirements](requirements)
 
-## Data flow diagram
+## Diagrams
 
-[DFD](DFD)
-
-## Entity relationship diagram
-
-[ERD](ERD)
-
-## UML diagram
-
-[UML](UML)
-
-## Use case diagram
-[Use case diagram](UseCaseDiagram)
+- [DFD](DFD)
+- [ERD](ERD)
+- [UML](UML)
+- [Use case diagram](UseCaseDiagram)
+- [Sequence](Sequence-diagram)
