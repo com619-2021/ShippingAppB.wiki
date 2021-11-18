@@ -1,0 +1,20 @@
+{
+    "ID": 1234567890,
+    "OrderLines": [
+        {
+            "Description": "Berth Reservation - Berth XYZ",
+            "Type": "Berth Service",
+            "Cost": 12.34
+        },
+        {
+            "Description": "Harbour - Guiding",
+            "Type": "Harbourmasters",
+            "Cost": 23.45
+        },
+        {
+            "Description": "Port - Unloading",
+            "Type": "Port Service",
+            "Cost": 23.45
+        },
+    ]
+}
