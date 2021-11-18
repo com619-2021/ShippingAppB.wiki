@@ -12,3 +12,4 @@ This is a micro-service dedicated to managing ship bookings coming into Southamp
 - [UML](UML)
 - [Use case diagram](UseCaseDiagram)
 - [Sequence](Sequence-diagram)
+- [Receipt example](files/recepitExample.json)
