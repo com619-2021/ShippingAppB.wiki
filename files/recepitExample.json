@@ -15,6 +15,6 @@
             "Description": "Port - Unloading",
             "Type": "Port Service",
             "Cost": 23.45
-        },
+        }
     ]
 }
