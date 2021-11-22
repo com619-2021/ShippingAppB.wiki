@@ -21,7 +21,7 @@ This is to show the JSON used as parameters for ReSTful communication.
 ```
 
 ## Receipt Example
-(Receipt Example)[files/receiptExample.json]
+[Receipt Example](files/receiptExample.json)
 ```JSON
 {
     "ID": 1234567890,
@@ -46,7 +46,7 @@ This is to show the JSON used as parameters for ReSTful communication.
 ```
 
 ## Getting Berth Services
-(Getting Berth Services)[files/GettingBerthServices.json]
+[Getting Berth Services](files/GettingBerthServices.json)
 ```JSON
 {
     "dayOfBooking": "2021-05-12",
