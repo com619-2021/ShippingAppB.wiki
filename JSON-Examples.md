@@ -44,3 +44,18 @@ This is to show the JSON used as parameters for ReSTful communication.
     ]
 }
 ```
+
+## Getting Berth Services
+(Getting Berth Services)[files/GettingBerthServices.json]
+```JSON
+{
+    "dayOfBooking": "2021-05-12",
+    "ship": {
+        "shipLength": 678.3,
+        "shipWidth": 67.0,
+        "shipDraft": 34.5,
+        "uuid": "38400000-8cf0-11bd-b23e-10b96e4ef00d",
+        "shipType": "Cargo"
+    }
+}
+```
