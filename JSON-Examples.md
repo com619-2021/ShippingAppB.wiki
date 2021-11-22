@@ -21,7 +21,7 @@ This is to show the JSON used as parameters for ReSTful communication.
 ```
 
 ## Receipt Example
-[Receipt Example](files/receiptExample.json)
+[Receipt Example](files/recepitExample.json)
 ```JSON
 {
     "ID": 1234567890,
