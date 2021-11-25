@@ -4,7 +4,7 @@ This is a micro-service dedicated to managing ship bookings coming into Southamp
 
 ## Documentation
 - [Requirements](requirements)
-- [JSON Examples](examples)
+- [JSON Examples](JSON-examples)
 
 ## Diagrams
 
