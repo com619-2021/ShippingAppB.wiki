@@ -1,1 +1,1 @@
-![gantt chart](https://drive.google.com/file/d/1xWZPOuMQzdEqZUBcXnRrOufHmdbBky9w/view?usp=sharing)
+![gantt chart](https://github.com/com619-2021/ShippingAppB/blob/Users/gantt.png?raw=true)
